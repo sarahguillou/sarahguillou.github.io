@@ -1,0 +1,31 @@
+---
+title: "Publications"
+format: html
+
+listing:
+  contents: publications.yml   # ou "publications/*.qmd"
+  type: default                # ou "table" ou "grid"
+  sort: "date desc"
+  categories: true             # affiche les étiquettes cliquables (ex. Article, Conférence, Thème)
+  sort-ui: [date, title]       # ajoute un menu de tri
+  filter-ui: [date, categories]
+  date-format: "YYYY"
+  fields: [date, title, journal, categories]
+---
+
+```{=html}
+<style>
+div.quarto-post .listing-title,
+div.quarto-post .listing-title a,
+.card-title,
+.card-title a,
+table.quarto-listing-table .listing-title {
+  font-size: 1rem !important;
+  color: #2b5c8f !important; /* Code hexadécimal, RGB ou nom (ex: darkblue) */
+}
+/* Style de la date en gras */
+.listing-date {
+  font-weight: bold !important;
+}
+</style>
+```

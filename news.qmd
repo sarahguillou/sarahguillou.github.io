@@ -2,3 +2,15 @@
 title: "News"
 editor: visual
 ---
+
+[AFSE Conference 10 december 2026](https://www.tresor.economie.gouv.fr/Evenements/2026/12/10/conference-dediee-a-l-evaluation-des-politiques-publiques) - Table Ronde sur les Politiques industrielles
+
+Guillou S. (2026), **Les patrons africains du football : pouvoir économique ou politique ?**, Football(s) , 9 | 2026, [En ligne](https://journals.openedition.org/footballs/2684) 
+
+Guillou S. (2026), **Les économies les plus industrialisées sont les économies les plus souveraines**, in *Idées Reçues sur l'avenir de l'industrie en France*, edited by E. Binois, V. Charlet and C. Granier, Publisher Le cavalier bleu
+
+```{=html}
+<!--
+tag : book, industrie
+-->
+```

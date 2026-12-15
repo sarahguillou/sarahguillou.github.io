@@ -1,7 +1,17 @@
-------------------------------------------------------------------------
 
 ---
 title: "Sarah Guillou - Economist"
+
+about:
+  template: jolla
+  links:
+    - text: IFE
+      href: https://ife.eco
+      target: _blank
+    - text: Email
+      href: mailto:sarah.guillou@sciencespo.fr
+      target: _blank
 ---
 
-This is my personal website. It describes my work as an economist. I am a PhD economist specialised on international and industrial economics. I do policy-oriented and empirical research dealing with the impact of policies on firms' competitiveness.
+This is my personal website. It describes my work as an economist. I am a PhD economist specialised on international and industrial economics. I am a research director at Institut Français d'Economie in Paris. I do policy-oriented research and empirical research dealing with the impact of policies on firms' competitiveness, specifically industrial and trade policies. I am also interested in football both the economy and the economics.
+
