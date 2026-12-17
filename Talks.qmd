@@ -4,5 +4,4 @@ format: html
 ---
 
 
-[AFSE Conference 10 december 2026](https://www.tresor.economie.gouv.fr/Evenements/2026/12/10/conference-dediee-a-l-evaluation-des-politiques-publiques) - Table Ronde sur les Politiques industrielles
-
+10/12/2026, Table ronde sur les Politiques industrielles [AFSE Conference 10 december 2026](https://www.tresor.economie.gouv.fr/Evenements/2026/12/10/conference-dediee-a-l-evaluation-des-politiques-publiques) - Table Ronde sur les Politiques industrielles)
